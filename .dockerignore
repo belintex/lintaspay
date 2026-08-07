@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.env
+.env.local
+*.log
+tests
+scripts
+coverage
+.vscode
+README.md
+ARCHITECTURE.md

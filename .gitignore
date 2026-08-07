@@ -1,0 +1,46 @@
+# Dependencies
+/node_modules
+
+# Build/Transpiled Files
+# This is the directory where TypeScript compiles your .ts files into .js files.
+# The common default is 'dist' or 'build', check your tsconfig.json 'outDir'.
+/dist
+/build
+/out
+/.vscode
+
+# TypeScript Cache
+# Speeds up compilation, but should not be committed.
+*.tsbuildinfo
+
+# Logs and Debugging
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+*.log
+
+# Environment Variables
+# Crucial for security - DO NOT commit files with secret keys!
+.env
+.env.*
+!.env.example 
+# Keep an example file (without actual keys) as a template for others
+
+# Testing / Coverage
+/coverage
+.nyc_output/
+
+# OS and Editor specific files
+.DS_Store # macOS
+Thumbs.db # Windows
+.vscode/ # VS Code settings (optional, you might want to share some)
+
+# JSON Environment Files
+*.env.json
+
+# Storage
+/storage/*
+!/storage/
+
+# notes
+research/
