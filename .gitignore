@@ -7,6 +7,10 @@
 /dist
 /build
 /out
+/static/*
+!/static/openapi.json
+!/static/openapi.yaml
+!/static/swagger.html
 /.vscode
 
 # TypeScript Cache
